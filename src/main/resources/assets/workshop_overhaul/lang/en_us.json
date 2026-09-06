@@ -1,0 +1,13 @@
+{
+  "item.workshop_overhaul.blue_alloy": "Blue Alloy",
+  "item.workshop_overhaul.red_science": "Red Science",
+  "item.workshop_overhaul.green_science": "Green Science",
+  "item.workshop_overhaul.overworld_science": "Overworld Science",
+  "item.workshop_overhaul.nether_science": "Nether Science",
+  "item.workshop_overhaul.sawblade": "Sawblade",
+  "item.workshop_overhaul.research_clipboard": "Research Clipboard",
+  "block.workshop_overhaul.multiblock_packer": "Multiblock Packer",
+  "block.workshop_overhaul.logistics_casing": "Logistics Casing",
+  "creativetab.workshop.science": "Science",
+  "creativetab.workshop": "Workshop Overhaul"
+}

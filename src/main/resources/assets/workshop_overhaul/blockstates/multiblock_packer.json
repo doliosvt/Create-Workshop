@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "workshop_overhaul:block/multiblock_packer"
+    }
+  }
+}

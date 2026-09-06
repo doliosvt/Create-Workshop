@@ -1,0 +1,16 @@
+{
+  "type": "create:item_application",
+  "ingredients": [
+    {
+      "item": "create:andesite_casing"
+    },
+    {
+      "item": "workshop_overhaul:blue_alloy"
+    }
+  ],
+  "results": [
+    {
+      "id": "workshop_overhaul:logistics_casing"
+    }
+  ]
+}
